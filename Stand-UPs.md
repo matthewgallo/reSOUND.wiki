@@ -11,3 +11,16 @@ I got my AJAX request working and I can now receive JSON data back from the API.
 _What could be challenging moving forward?_
 ***
 I will need to figure out to pull out the location id  (it is in a hash inside of an array, inside of another array). Once I do this, the next task will be starting the each loop to show specific values for the upcoming events.
+***
+### March 11, 2015
+_What did I do yesterday?_
+***
+I finished setting up my design so it is not left to do all at the end, made some minor changes. Worked on getting/formatting/pulling out specific things from within the JSON data I was receiving from the API.
+***
+_What am I going to do today?_
+***
+Today I am going to finish getting the specific things I want out of the JSON return for the upcoming events (events#index).
+***
+_Challenges?_
+***
+Accessing data that is within an array that's within another array. Displaying the return in the view.
