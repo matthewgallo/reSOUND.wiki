@@ -24,3 +24,16 @@ Today I am going to finish getting the specific things I want out of the JSON re
 _Challenges?_
 ***
 Accessing data that is within an array that's within another array. Displaying the return in the view.
+***
+### March 12, 2015
+_What did I do yesterday?_
+***
+I was able to pull out the data from the returning JSON that I wanted in my index page for finding upcoming local events.
+***
+_What am I going to do today?_
+***
+Thing I most want to get done today is display this information out in to the view. I'm not sure how long this will take since I am displaying it via an AJAX request. Might be a little tricky.
+***
+_Challenges?_
+***
+The challenge today will be moving the each loop I had in my controller in to the view now that I am receiving the data that I want. I will need to do this for the show page as well, which may also be tough since I am receiving all of the data from an API request, not from the database.
