@@ -52,7 +52,7 @@ Mongodb
 ### March 15, 2015
 _What did you do yesterday?_
 ***
-Yesterday I worked on adding some jquery. Now when you click on artist, venue, or location in the nav bar, it scrolls down nicely to that section of the page, instead of jumping down. I also fixed an issue where if you searched for an event, the results would display but in the middle of the page since I am doing an AJAX request, I added some jquery so that it automatically scrolls to the top of the page once that page loads. Also, I did some planning on setting up my database and think that I'm going to stick with mysql instead of mongo just because of the time constraint for this project. 
+Yesterday I worked on adding some jquery. Now when you click on artist, venue, or location in the nav bar, it scrolls down nicely to that section of the page, instead of jumping down. I also fixed an issue where if you searched for an event, the results would display but in the middle of the page since I am doing an AJAX request, I added some jquery so that it automatically scrolls to the top of the page once that page loads. Also, I did some planning on setting up my database and think that I'm going to stick with mysql instead of mongo just because of the time constraint for this project. I also made some migrations containing event_json and event_id for my events, artists, and venues tables in my database, setting it up for the incoming data.
 ***
 _What are you going to do today?_
 ***
