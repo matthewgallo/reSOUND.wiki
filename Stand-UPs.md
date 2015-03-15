@@ -57,6 +57,7 @@ Yesterday I worked on adding some jquery. Now when you click on artist, venue, o
 _What are you going to do today?_
 ***
 Today I will do some research using JSON.parse so I can save incoming JSON data to my database. This is an important step so it will be my main focus. I will save the data for each event and the counter_id that I assigned to each incoming event (counter_id will be used to be able to display the show page for an event).
+***
 _Challenges?_
 ***
 The main challenge in getting this done is figuring out how I am actually going to get this data saved to the database.
