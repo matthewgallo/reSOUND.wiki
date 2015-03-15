@@ -38,6 +38,17 @@ _Challenges?_
 ***
 The challenge today will be moving the each loop I had in my controller in to the view now that I am receiving the data that I want. I will need to do this for the show page as well, which may also be tough since I am receiving all of the data from an API request, not from the database.
 ***
+### March 14, 2015
+_What did I do yesterday?_
+Yesterday I work on getting the incoming JSON for all of the events to show on the page (displaying JSON in the view). Fixed some minor styling issues with background pictures for these sections: locationwrap, artistsearchwrap, venuewrap.
+***
+_What am I going to do today?_
+Research what database I should use. Mongo or mysql. Work on accessing one events data so I can have a show page (this depends on being able to access an id for a specific event aka I need to save this stuff to the db).
+This is comment was retroactively added: Working on getting mongodb implemented in my project for half a day was not a good use of time. Learning how to utilize this database in only one week would not be the right choice for me. I decided to add a counter_id for each incoming event and that will be what I use to access a particular events details.
+***
+_Challenges?_
+***
+Mongodb
 ### March 15, 2015
 _What did you do yesterday?_
 ***
