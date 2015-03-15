@@ -37,3 +37,15 @@ Thing I most want to get done today is display this information out in to the vi
 _Challenges?_
 ***
 The challenge today will be moving the each loop I had in my controller in to the view now that I am receiving the data that I want. I will need to do this for the show page as well, which may also be tough since I am receiving all of the data from an API request, not from the database.
+***
+### March 15, 2015
+_What did you do yesterday?_
+***
+Yesterday I worked on adding some jquery. Now when you click on artist, venue, or location in the nav bar, it scrolls down nicely to that section of the page, instead of jumping down. I also fixed an issue where if you searched for an event, the results would display but in the middle of the page since I am doing an AJAX request, I added some jquery so that it automatically scrolls to the top of the page once that page loads. Also, I did some planning on setting up my database and think that I'm going to stick with mysql instead of mongo just because of the time constraint for this project. 
+***
+_What are you going to do today?_
+***
+Today I will do some research using JSON.parse so I can save incoming JSON data to my database. This is an important step so it will be my main focus. I will save the data for each event and the counter_id that I assigned to each incoming event (counter_id will be used to be able to display the show page for an event).
+_Challenges?_
+***
+The main challenge in getting this done is figuring out how I am actually going to get this data saved to the database.
