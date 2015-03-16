@@ -67,7 +67,7 @@ I did a lot of research on how to store JSON in mysql (serialize, store). Howeve
 ***
 _What am I going to do today?_
 ***
-Most importantly, for today I need to save incoming data to the database and have the counter_id for each event, save along with each event. Work on show page stuff, so when I get it working I can just fill in all of the data specific to each event.
+Most importantly, for today I need to save incoming data to the database and have the counter_id for each event, save along with each event. Work on show page stuff, so when I get it working I can just fill in all of the data specific to each event. _Actually, I don't need to user the counter_id as the id for the show page because when I save it to the db it is automatically going to have an id assigned to it._
 ***
 _Challenges?_
 ***
