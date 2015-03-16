@@ -44,7 +44,7 @@ Yesterday I work on getting the incoming JSON for all of the events to show on t
 ***
 _What am I going to do today?_
 Research what database I should use. Mongo or mysql. Work on accessing one events data so I can have a show page (this depends on being able to access an id for a specific event aka I need to save this stuff to the db).
-This comment was retroactively added: Working on getting mongodb implemented in my project for half a day was not a good use of time. Learning how to utilize this database in only one week would not be the right choice for me. I decided to add a counter_id for each incoming event and that will be what I use to access a particular event's details.
+**This comment was retroactively added**: Working on getting mongodb implemented in my project for half a day was not a good use of time. Learning how to utilize this database in only one week would not be the right choice for me. I decided to add a counter_id for each incoming event and that will be what I use to access a particular event's details.
 ***
 _Challenges?_
 ***
