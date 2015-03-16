@@ -61,3 +61,14 @@ Today I will do some research using JSON.parse so I can save incoming JSON data 
 _Challenges?_
 ***
 The main challenge in getting this done is figuring out how I am actually going to get this data saved to the database.
+### March 16, 2015
+_What did I do yesterday?_
+I did a lot of research on how to store JSON in mysql (serialize, store). However, I converted all of the upcoming events to a string individually so I might not need to go this route. Each event will have it's own colum and the counter_id will be associated with each event.
+***
+_What am I going to do today?_
+***
+Most importantly, for today I need to save incoming data to the database and have the counter_id for each event, save along with each event. Work on show page stuff, so when I get it working I can just fill in all of the data specific to each event.
+***
+_Challenges?_
+***
+Saving incoming JSON from songkick API to database after a search has been made on the home page, either for location's, artist's, or venue's upcoming events.
