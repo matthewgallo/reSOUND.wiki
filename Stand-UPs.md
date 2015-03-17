@@ -83,4 +83,4 @@ I need to fix how the data is being saved, it duplicates if you search for the s
 ***
 _Challenges?_
 ***
-Getting my .where() for only displaying the event that I search for. And also not saving events for something that is already saved in the database.
+Getting my .where() for only displaying the event that I search for. And also not saving events for something that is already saved in the database. MVP presentation tomorrow!!!!!
