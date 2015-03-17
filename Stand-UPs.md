@@ -72,3 +72,15 @@ Most importantly, for today I need to save incoming data to the database and hav
 _Challenges?_
 ***
 Saving incoming JSON from songkick API to database after a search has been made on the home page, either for location's, artist's, or venue's upcoming events.
+### March 17, 2015
+_What did I do yesterday?_
+***
+I finally got incoming data from the api request saving to my database! woohoo!! I now can access the show pages for an event, I would like to access those via AJAX since everything else is so far, but I can work on that later today.
+***
+_What am I going to do today?_
+***
+I need to fix how the data is being saved, it duplicates if you search for the same thing twice, instead of using what has already been put in the database for that search. It is also returning every single event in the database and not the ones that you searched for. Despite these two gotchas...it's getting closer.
+***
+_Challenges?_
+***
+Getting my .where() for only displaying the event that I search for. And also not saving events for something that is already saved in the database.
