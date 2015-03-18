@@ -84,3 +84,15 @@ I need to fix how the data is being saved, it duplicates if you search for the s
 _Challenges?_
 ***
 Getting my .where() for only displaying the event that I search for. And also not saving events for something that is already saved in the database. MVP presentation tomorrow!!!!!
+### March 18, 2015
+_What did I do yesterday?_
+***
+I can finally only display the results that are searched for, however, it is still displaying everything that matches the search as well as still querying the api for the info as well. I need it to be able to pull the data from the database if it already exists, if not, get it from the API and save those results to the database. I now have audio clips from Spotify for artist search. Since there can be multiple artists for location and venue search, I'm not 100% sure how to handle that. 
+***
+_What am I going to do today?_
+***
+Today, I'd like to figure out the issue I'm having with searching for an existing artist, and using what is already in the database instead of displaying what is in the database and querying the database.
+***
+_Challenges?_
+***
+I'm not sure how to only use what is already in the database, if it exists. I added an event_id column which contains a unique id for every event in my database so I think I can utilize this to display those events if someone searches for an event that those are contained within.
