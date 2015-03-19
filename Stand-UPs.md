@@ -96,3 +96,15 @@ Today, I'd like to figure out the issue I'm having with searching for an existin
 _Challenges?_
 ***
 I'm not sure how to only use what is already in the database, if it exists. I added an event_id column which contains a unique id for every event in my database so I think I can utilize this to display those events if someone searches for an event that those are contained within.
+### March 19, 2015
+_What did I do yesterday?_
+***
+I finally don't have searches duplicating in the database! If something already exists in the db, and is searched for, the search does not query the API, but takes the results that are already stored in the db. Navbar links are working with AJAX, redirecting to specific id wrap on home page.
+***
+_What am I going to do today?_
+***
+Today I need to figure out how to only display the Spotify info if the artist exists within the Spotify database of artists. Right now, if you click on an artist's event who is not in the Spotify database of artists, I receive a "undefined method `[]' for nil:NilClass” error. I was thinking if could just have a if check for this in the view where all of the Spotify info in rendered. We'll see...
+***
+_Challenges?_
+***
+Issue with artist's who aren't in Spotify's list of artist's, how to only display their event info from Songkick and not the Spotify stuff. Navbar links don't match up when clicking on them from a show page.
