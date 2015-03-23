@@ -108,3 +108,15 @@ Today I need to figure out how to only display the Spotify info if the artist ex
 _Challenges?_
 ***
 Issue with artist's who aren't in Spotify's list of artist's, how to only display their event info from Songkick and not the Spotify stuff. Navbar links don't match up when clicking on them from a show page.
+### March 23, 2015
+_What did I do yesterday?_
+***
+Yesterday I worked on bringing in more info for the show pages of each event. I added a video for each artist, however, since it was randomly selected I couldn't control what was going to be displayed. For some artists, the videos were not appropriate. So I decided to add in biographies instead of the video.
+***
+_What am I going to do today?_
+***
+Today I need to fix an issue where if an artist does not have any biography or related artists listed. Right now, the app just breaks and I get undefined [] for nil:NilClass. This will be my main focus for today in addition to upgrading my ClearDB on heroku. I am going to need more space than 5mb to store all of the upcoming performances data.
+***
+_Challenges?_
+***
+I am not sure how I am going to show bio/related artists only if they exist. (Maybe use -> .try(:[], 'blah')???)
