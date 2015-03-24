@@ -120,3 +120,15 @@ Today I need to fix an issue where if an artist does not have any biography or r
 _Challenges?_
 ***
 I am not sure how I am going to show bio/related artists only if they exist. (Maybe use -> .try(:[], 'blah')???)
+### March 24, 2015
+_What did I do yesterday?_
+***
+Yesterday I was able to add some logic making artist's bios not showing up if they are nil. This was the biggest problem I was currently dealing with. I also updated my heroku db as well so I have enough space to store all of the JSON that each event is stored with. I setup up a custom url with google domains as well.
+***
+_What am I going to do today?_
+***
+Today I am going to change the date and time formatting of my events so they are more readable. I'll have to use Time.parse() and Date.parse() parse the JSON since I'm receiving it as a string and then use .strftime to display the way I want. I also want to be able to type in resoundlivemusic.com and have that redirect to the domain I setup for my application (www.resoundlivemusic.com).
+***
+_Challenges?_
+***
+I'm not sure how to redirect my domain without the www. prefix, but with some google searching I should be able to figure this out.
