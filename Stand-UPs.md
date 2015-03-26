@@ -135,7 +135,7 @@ I'm not sure how to redirect my domain without the www. prefix, but with some go
 ### March 26, 2015
 _What did I do yesterday?_
 ***
-I worked on my presentation, need to not be boring! I made a new video of my app which includes audio this time for the sample clips. Also, made sure that my deployed version of the app of functioning properly.
+I worked on my presentation, need to not be boring! I made a new video of my app which includes audio this time for the sample clips. Also, made sure that my deployed version of the app of functioning properly (specifically the version with the custom url, www.resoundlivemusic.com)
 ***
 _What am I going to do today?_
 ***
