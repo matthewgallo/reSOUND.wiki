@@ -143,4 +143,4 @@ Today, I'd like to practice my presentation a little bit more. We have more prac
 ***
 _Challenges?_
 ***
-Staying relaxed while giving my presentation.
+Staying relaxed while giving my presentation. No umms, uhs. Speak louder and more clearly. Louder voice == More confident
