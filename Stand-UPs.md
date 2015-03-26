@@ -132,3 +132,15 @@ Today I am going to change the date and time formatting of my events so they are
 _Challenges?_
 ***
 I'm not sure how to redirect my domain without the www. prefix, but with some google searching I should be able to figure this out.
+### March 26, 2015
+_What did I do yesterday?_
+***
+I worked on my presentation, need to not be boring! I made a new video of my app which includes audio this time for the sample clips. Also, made sure that my deployed version of the app of functioning properly.
+***
+_What am I going to do today?_
+***
+Today, I'd like to practice my presentation a little bit more. We have more practice presentations this afternoon so this should help smooth things out.
+***
+_Challenges?_
+***
+Staying relaxed while giving my presentation.
